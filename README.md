@@ -1,12 +1,12 @@
-# AURELLE.bag ♡
+![AURELLE.bag](images/aurelle-hero.png)
 
 **A little luxury for your desktop.**
-
-![AURELLE.bag](images/aurelle-bag-front.png)
 
 AURELLE.bag is my first desktop app. I wanted a prettier place to tuck away the screenshots, photos, and little things that end up scattered across my desktop.
 
 Pick a purse, add a charm, and give it a spin. Drop in a file and watch it slip inside. Click the purse whenever you want to see what’s in your bag.
+
+![AURELLE.bag desktop purse](images/aurelle-bag-front.png)
 
 ## Download
 
