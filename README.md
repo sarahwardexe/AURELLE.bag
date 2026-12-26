@@ -1,14 +1,16 @@
-# AURELLE.bag
+# AURELLE.bag ♡
 
-An interactive desktop purse for your files and folders, for Windows 11.
+**A little luxury for your desktop.**
 
 ![AURELLE.bag](images/aurelle-bag-front.png)
 
-AURELLE.bag sits on your desktop as a small animated purse. Drop files or folders onto it and they are moved into the bag. Click the purse to open it, search what's inside, and take things back out whenever you like.
+AURELLE.bag is my first desktop app. I wanted a prettier place to tuck away the screenshots, photos, and little things that end up scattered across my desktop.
+
+Pick a purse, add a charm, and give it a spin. Drop in a file and watch it slip inside. Click the purse whenever you want to see what’s in your bag.
 
 ## Download
 
-Go to the [**Releases**](https://github.com/sarahwardexe/AURELLE.bag/releases/latest) page and download one of these:
+Go to the [**Releases**](https://github.com/sarahwardexe/AURELLE.bag/releases) page and download one of these:
 
 | File | What it is |
 | --- | --- |
@@ -50,9 +52,9 @@ Quit the purse, then uninstall it from **Settings > Apps > Installed apps**. You
 
 This build is unsigned. Windows may display an unknown publisher warning. Download it from this repository's Releases page and compare its SHA-256 hash with the release notes before opening it. If the hashes differ, discard the download.
 
-## Reporting a problem
+## Tell me what you think ♡
 
-Open an [issue](https://github.com/sarahwardexe/AURELLE.bag/issues) and include your Windows version, what you were doing, and what you expected to happen. Please don't attach files from your bag.
+I’d love to hear which purse you picked and what you’d like to see next. If something goes wrong, open an [issue](https://github.com/sarahwardexe/AURELLE.bag/issues) and include your Windows version, what you were doing, and what you expected to happen. Please don't attach files from your bag.
 
 ## Leather credits
 
