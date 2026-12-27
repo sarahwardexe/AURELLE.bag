@@ -56,26 +56,19 @@ This build is unsigned. Windows may display an unknown publisher warning. Downlo
 
 I’d love to hear which purse you picked and what you’d like to see next. If something goes wrong, open an [issue](https://github.com/sarahwardexe/AURELLE.bag/issues) and include your Windows version, what you were doing, and what you expected to happen. Please don't attach files from your bag.
 
-## Leather credits
+## Material Credits
 
-Sarah Ward designed and coded AURELLE.bag. The five handbag styles use the following leather finishes.
+Sarah Ward designed and coded AURELLE.bag. The table lists the leather finishes for each purse and the materials used in the editable Blender models. Some finishes differ in the app.
 
-| Style | Material | Creator and source | License or origin |
+| Used in | Material | Creator and source | License or origin |
 | --- | --- | --- | --- |
 | Noir | Original leather finish | Sarah Ward, created with Meshy | Author's own model |
 | Black Croc | [Dark Black Croco Leather](https://www.blendkit.com/asset-gallery-detail/d17f907c-d5ce-43e8-ae7a-03bc1b9f8a33/) | antoine f, BlendKit | Royalty-free |
 | Dark Green Croc | Deep Green Croco Leather | antoine f, BlendKit | Royalty-free |
 | Pink Croc | [Burgundy croc leather](https://www.meshy.ai/textures/leather/burgundy-croc-leather) | Meshy texture library | CC0 |
 | Beige & Black | [Beige leather](https://www.meshy.ai/textures/leather/beige-leather) | ambientCG via the Meshy texture library | CC0 |
-
-## Additional Blender material credits
-
-The editable Blender models also use these materials. The credits below refer to the modeling files. The finished app can use different textures and finishes.
-
-| Material | Creator | License in the Blender file |
-| --- | --- | --- |
-| Leather Fabric - Black 70 | James Middleton | Royalty-free |
-| Leather | Infeeq | Royalty-free |
-| Fine Gold | Nobody | Royalty-free |
-| Polished 24k Gold | Abin Suresh | Royalty-free |
-| Procedural Silver | Matheus Godoi | Royalty-free |
+| Blender models | Leather Fabric - Black 70 | James Middleton | Royalty-free |
+| Blender models | Leather | Infeeq | Royalty-free |
+| Blender models | Fine Gold | Nobody | Royalty-free |
+| Blender models | Polished 24k Gold | Abin Suresh | Royalty-free |
+| Blender models | Procedural Silver | Matheus Godoi | Royalty-free |
