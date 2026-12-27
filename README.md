@@ -1,4 +1,4 @@
-![AURELLE.bag](images/aurelle-hero.png)
+![AURELLE.bag](images/aurelle-hero.jpg)
 
 **A little luxury for your desktop.**
 
