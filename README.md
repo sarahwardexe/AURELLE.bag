@@ -54,15 +54,16 @@ This build is unsigned. Windows may display an unknown publisher warning. Downlo
 
 ## Tell me what you think ♡
 
-I’d love to hear which purse you picked and what you’d like to see next. If something goes wrong, open an [issue](https://github.com/sarahwardexe/AURELLE.bag/issues) and include your Windows version, what you were doing, and what you expected to happen. Please don't attach files from your bag.
+I’d love to hear which purse you picked and what you’d like to see next.
+
+If you encounter an issue, please [open an issue](https://github.com/sarahwardexe/AURELLE.bag/issues/new) describing the problem you’re experiencing, your Windows version, the steps leading up to the issue, what you expected to happen, and what actually happened. Please include any error messages, how frequently the issue occurs, and any troubleshooting steps you’ve already taken.
 
 ## Material Credits
 
-Sarah Ward designed and coded AURELLE.bag. The table lists the leather finishes for each purse and the materials used in the editable Blender models. Some finishes differ in the app.
+Sarah Ward designed and coded AURELLE.bag. The table lists third-party leather finishes and the materials used in the editable Blender models. Some finishes differ in the app.
 
 | Used in | Material | Creator and source | License or origin |
 | --- | --- | --- | --- |
-| Noir | Original leather finish | Sarah Ward, created with Meshy | Author's own model |
 | Black Croc | [Dark Black Croco Leather](https://www.blendkit.com/asset-gallery-detail/d17f907c-d5ce-43e8-ae7a-03bc1b9f8a33/) | antoine f, BlendKit | Royalty-free |
 | Dark Green Croc | Deep Green Croco Leather | antoine f, BlendKit | Royalty-free |
 | Pink Croc | [Burgundy croc leather](https://www.meshy.ai/textures/leather/burgundy-croc-leather) | Meshy texture library | CC0 |
