@@ -28,13 +28,21 @@ When you drop files onto the purse, the **originals are moved** out of their sou
 - **Drag and drop in.** Drag files or folders from File Explorer onto the purse. It opens slightly to show how many items are coming, then a card or stack slides in after the move succeeds.
 - **Undo last move.** Returns the most recent batch to its original folders during the current session.
 - **Search and retrieve.** Search by name (Ctrl+F), sort by name, modified time or size, then Move out or Copy out. Drag from the list to an Explorer folder to copy files out.
-- **Five purse styles.** Noir, Black Croc, Dark Green Croc, Pink Croc, and Beige & Black. Right-click the bag and open **Charms** to choose **Cœur**, **Horse** or **None**. Your selection stays with you across all five styles. Noir has a plain leather flap with no foil stamp.
+- **Five purse styles.** Right-click the bag and choose **Purse style** to see the collection. Open **Charms** to choose **Cœur**, **Horse** or **None**. Your selection stays with you across all five styles. Noir has a plain leather flap with no foil stamp.
 - **Four sizes.** Extra Large is the default. Choose 2XL, 3XL or 4XL for a bigger purse.
 - **Orbit view.** Right-drag to turn the purse, tip it, or roll it. Flick to coast. Press Home to return to the front view.
 - **Light and dark.** Follows your Windows theme, or choose champagne glass (light) or smoked glass (dark).
 - **Remembers your setup.** Charm, style, size, position, orientation and Always on top are saved.
 
 ![Purse styles](images/purse-styles.png)
+
+| Purse | Leather finish | Hardware |
+| --- | --- | --- |
+| **Noir** | Smooth Leather | Gold |
+| **Obsidienne** | Croc-Embossed Leather | Silver |
+| **Vert Impérial** | Croc-Embossed Leather | Gold |
+| **Framboise** | Croc-Embossed Leather | Rose Gold |
+| **Vanille & Espresso** | Two-Tone Grained Leather | Gold |
 
 ## Where your files go
 
@@ -64,10 +72,10 @@ Sarah Ward designed and coded AURELLE.bag. The table lists third-party leather f
 
 | Used in | Material | Creator and source | License or origin |
 | --- | --- | --- | --- |
-| Black Croc | [Dark Black Croco Leather](https://www.blendkit.com/asset-gallery-detail/d17f907c-d5ce-43e8-ae7a-03bc1b9f8a33/) | antoine f, BlendKit | Royalty-free |
-| Dark Green Croc | Deep Green Croco Leather | antoine f, BlendKit | Royalty-free |
-| Pink Croc | [Burgundy croc leather](https://www.meshy.ai/textures/leather/burgundy-croc-leather) | Meshy texture library | CC0 |
-| Beige & Black | [Beige leather](https://www.meshy.ai/textures/leather/beige-leather) | ambientCG via the Meshy texture library | CC0 |
+| Obsidienne | [Dark Black Croco Leather](https://www.blendkit.com/asset-gallery-detail/d17f907c-d5ce-43e8-ae7a-03bc1b9f8a33/) | antoine f, BlendKit | Royalty-free |
+| Vert Impérial | Deep Green Croco Leather | antoine f, BlendKit | Royalty-free |
+| Framboise | [Burgundy croc leather](https://www.meshy.ai/textures/leather/burgundy-croc-leather) | Meshy texture library | CC0 |
+| Vanille & Espresso | [Beige leather](https://www.meshy.ai/textures/leather/beige-leather) | ambientCG via the Meshy texture library | CC0 |
 | Blender models | Leather Fabric - Black 70 | James Middleton | Royalty-free |
 | Blender models | Leather | Infeeq | Royalty-free |
 | Blender models | Fine Gold | Nobody | Royalty-free |
