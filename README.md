@@ -68,7 +68,9 @@ If you encounter an issue, please [open an issue](https://github.com/sarahwardex
 
 ## Material Credits
 
-Sarah Ward designed and coded AURELLE.bag. The table lists third-party leather finishes and the materials used in the editable Blender models. Some finishes differ in the app.
+Created and designed by Sarah Ward.
+
+The table lists third-party leather finishes and the materials used in the editable Blender models. Some finishes differ in the app.
 
 | Used in | Material | Creator and source | License or origin |
 | --- | --- | --- | --- |
