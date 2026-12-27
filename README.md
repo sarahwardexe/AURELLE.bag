@@ -6,7 +6,7 @@ AURELLE.bag is my first desktop app. I wanted a prettier place to tuck away the 
 
 Pick a purse, add a charm, and give it a spin. Drop in a file and watch it slip inside. Click the purse whenever you want to see what’s in your bag.
 
-![AURELLE.bag desktop purse](images/aurelle-bag-front.png)
+https://github.com/user-attachments/assets/531959e2-b66c-4e93-96a6-9d4249e28973
 
 ## Download
 
