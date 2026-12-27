@@ -74,7 +74,6 @@ The editable Blender models also use these materials. The credits below refer to
 
 | Material | Creator | License in the Blender file |
 | --- | --- | --- |
-| Dark Green Croco Leather | antoine f | Royalty-free |
 | Leather Fabric - Black 70 | James Middleton | Royalty-free |
 | Leather | Infeeq | Royalty-free |
 | Fine Gold | Nobody | Royalty-free |
