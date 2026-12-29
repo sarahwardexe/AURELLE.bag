@@ -66,6 +66,10 @@ I’d love to hear which purse you picked and what you’d like to see next.
 
 If you encounter an issue, please [open an issue](https://github.com/sarahwardexe/AURELLE.bag/issues/new) describing the problem you’re experiencing, your Windows version, the steps leading up to the issue, what you expected to happen, and what actually happened. Please include any error messages, how frequently the issue occurs, and any troubleshooting steps you’ve already taken.
 
+## Inspiration Credit
+
+AURELLE.bag was inspired by Sharon, the creator of [B\*rkin Bag](https://www.securethebag.online/), a desktop handbag designed exclusively for macOS. Her original concept inspired me to create my own interpretation for Windows, with my own 3D designs and creative direction. ♡
+
 ## Material Credits
 
 Created and designed by Sarah Ward.
