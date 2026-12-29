@@ -70,6 +70,10 @@ If you encounter an issue, please [open an issue](https://github.com/sarahwardex
 
 AURELLE.bag was inspired by Sharon, the creator of [B\*rkin Bag](https://www.securethebag.online/), a desktop handbag designed exclusively for macOS. Her original concept inspired me to create my own interpretation for Windows, with my own 3D designs and creative direction. ♡
 
+## Disclaimer
+
+AURELLE.bag is an independent Windows desktop application. It is not affiliated with, endorsed by, or sponsored by Hermès International. All referenced trademarks belong to their respective owners. The handbags featured in this application are digital creations; no physical handbags are sold.
+
 ## Material Credits
 
 Created and designed by Sarah Ward.
