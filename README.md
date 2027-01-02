@@ -1,4 +1,4 @@
-![AURELLE.bag](images/aurelle-hero.jpg)
+![AURELLE.bag, a handbag for your desktop. Five purses in green, black, raspberry, cream and smooth black leather among pink clouds.](images/aurelle-readme-banner.png)
 
 **A little luxury for your desktop.**
 
